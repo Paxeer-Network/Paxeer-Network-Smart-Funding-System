@@ -19,13 +19,13 @@ info:
   version: 0.1.0
   contact:
     name: Sidiora Team
-    email: admin@sidiora.exchange
+    email: legal@paxeer.network
   license:
     name: MIT
     url: https://opensource.org/licenses/MIT
 
 servers:
-  - url: https://us-east-1.user-stats.sidiora.exchange
+  - url: https://user-stats.invalid
     description: Production server
 
 tags:

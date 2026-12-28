@@ -2,7 +2,7 @@
  * Default SDK configuration values
  */
 export const DEFAULT_CONFIG = {
-  BASE_URL: 'https://us-east-1.user-stats.sidiora.exchange',
+  BASE_URL: 'https://user-stats.invalid',
   TIMEOUT: 30000,
   RETRY_ATTEMPTS: 3,
   RETRY_DELAY: 1000,

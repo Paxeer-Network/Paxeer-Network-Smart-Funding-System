@@ -86,7 +86,7 @@ Get current user status.
 
 ## User Stats SDK REST API
 
-Base URL: `https://us-east-1.user-stats.sidiora.exchange`
+Base URL: `https://user-stats.invalid`
 
 ### Portfolio
 

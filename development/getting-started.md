@@ -69,4 +69,4 @@ pm2 logs paxeer-frontend
 | Graph Node | http://localhost:8020 |
 | Paxscan Explorer | https://paxscan.paxeer.app |
 | RPC | https://public-rpc.paxeer.app/rpc |
-| User Stats API | https://us-east-1.user-stats.sidiora.exchange |
+| User Stats API | https://user-stats.invalid |

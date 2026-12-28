@@ -12,7 +12,7 @@ If you discover a security vulnerability, please report it responsibly.
 
 **Do NOT open a public issue.**
 
-Instead, email security@paxeer.com with:
+Instead, email legal@paxeer.network with:
 
 - Description of the vulnerability
 - Steps to reproduce

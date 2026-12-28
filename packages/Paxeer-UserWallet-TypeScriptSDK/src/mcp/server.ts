@@ -16,7 +16,7 @@ dotenv.config();
  *   node dist/mcp/server.js
  *
  * Environment variables:
- *   API_BASE_URL  — Base URL for the API (default: https://us-east-1.user-stats.sidiora.exchange)
+ *   API_BASE_URL  — Base URL for the API (default: https://user-stats.invalid)
  *   API_TOKEN     — Bearer token for authentication
  *   API_KEY       — API key for authentication
  */
@@ -29,7 +29,7 @@ const SERVER_INFO: MCPServerInfo = {
 
 // Configure HTTP client from environment
 httpClient.configure({
-  baseUrl: process.env.API_BASE_URL || 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: process.env.API_BASE_URL || 'https://user-stats.invalid',
   token: process.env.API_TOKEN,
   apiKey: process.env.API_KEY,
 });

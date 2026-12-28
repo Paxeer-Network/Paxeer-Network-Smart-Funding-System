@@ -9,7 +9,7 @@ import { getBalance, getPnlHistory } from '../src/api';
 
 // Initialize the SDK client
 const client = new ApiClient({
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   token: 'your-auth-token',
 });
 

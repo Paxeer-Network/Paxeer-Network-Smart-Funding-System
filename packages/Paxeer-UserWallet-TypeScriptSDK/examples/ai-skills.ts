@@ -17,7 +17,7 @@ import { httpClient } from '../src/lib/http-client';
 // ============================================
 
 httpClient.configure({
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   token: 'your-auth-token',
 });
 

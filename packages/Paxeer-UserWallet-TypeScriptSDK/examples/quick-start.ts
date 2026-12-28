@@ -12,7 +12,7 @@ import { ApiError } from '../src/lib';
 // ============================================
 
 const client = new ApiClient({
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   // Authentication (choose one)
   token: 'your-bearer-token',
   // apiKey: 'your-api-key',

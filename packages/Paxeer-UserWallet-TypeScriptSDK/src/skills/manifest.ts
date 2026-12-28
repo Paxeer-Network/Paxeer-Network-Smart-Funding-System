@@ -13,7 +13,7 @@ export const skillManifest: SkillManifest = {
   apiVersion: '0.1.0',
   apiDescription:
     'Portfolio tracking and analytics service for Paxeer Network wallets.\n\nProvides real-time portfolio data, token holdings, transaction history,\nPNL tracking, and chart data for visualization.\n\n## Features\n- **Portfolio Overview**: Complete wallet summary with native and token holdings\n- **Token Holdings**: Detailed token balances with USD values\n- **Transaction History**: Native transactions and ERC-20/721 transfers\n- **PNL Tracking**: Daily profit/loss calculations and history\n- **Chart Data**: Time-series data for portfolio analytics\n\n## Authentication\nCurrently no authentication required. Rate limiting applies.\n',
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   totalSkills: 15,
   categories: [
     {

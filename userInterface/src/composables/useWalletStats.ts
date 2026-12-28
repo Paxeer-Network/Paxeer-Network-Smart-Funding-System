@@ -12,7 +12,7 @@ import {
 
 const STATS_BASE_URL =
   import.meta.env.VITE_WALLET_STATS_API_URL ||
-  "https://us-east-1.user-stats.sidiora.exchange";
+  "https://user-stats.invalid";
 
 let client: ApiClient | null = null;
 

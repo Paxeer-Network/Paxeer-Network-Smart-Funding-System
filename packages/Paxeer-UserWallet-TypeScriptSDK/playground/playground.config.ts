@@ -68,7 +68,7 @@ PNL tracking, and chart data for visualization.
 ## Authentication
 Currently no authentication required. Rate limiting applies.
 ',
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   specPath: './openapi.yaml',
   theme: {
     primaryColor: '#6366f1',

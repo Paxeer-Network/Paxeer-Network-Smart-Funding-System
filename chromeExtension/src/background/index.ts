@@ -41,7 +41,7 @@ const DEFAULTS: StoredData = {
 const PAXEER_RPC = "https://public-rpc.paxeer.app/rpc";
 const PAXEER_CHAIN_ID = 125;
 const BACKEND_URL = "http://localhost:4200";
-const WALLET_STATS_API = "https://us-east-1.user-stats.sidiora.exchange";
+const WALLET_STATS_API = "https://user-stats.invalid";
 const USDL_TOKEN = "0x7c69c84daAEe90B21eeCABDb8f0387897E9B7B37";
 
 const paxeerChain = {

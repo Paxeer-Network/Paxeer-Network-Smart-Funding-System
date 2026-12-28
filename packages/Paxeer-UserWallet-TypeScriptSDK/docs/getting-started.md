@@ -12,7 +12,7 @@ npm install @paxeer-network/user-stats-typescript-sdk
 import { ApiClient } from '@paxeer-network/user-stats-typescript-sdk';
 
 const client = new ApiClient({
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   token: 'your-auth-token',
 });
 ```
@@ -26,7 +26,7 @@ import { httpClient } from '@paxeer-network/user-stats-typescript-sdk/lib';
 
 // Configure the HTTP client first
 httpClient.configure({
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   token: 'your-auth-token',
 });
 
@@ -43,7 +43,7 @@ import { ApiClient } from '@paxeer-network/user-stats-typescript-sdk';
 
 // Initialize SDK before rendering
 const client = new ApiClient({
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   token: 'your-auth-token',
 });
 

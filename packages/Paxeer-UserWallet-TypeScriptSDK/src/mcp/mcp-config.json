@@ -7,7 +7,7 @@
         "dist/mcp/server.js"
       ],
       "env": {
-        "API_BASE_URL": "https://us-east-1.user-stats.sidiora.exchange",
+        "API_BASE_URL": "https://user-stats.invalid",
         "API_TOKEN": "<your-token>"
       }
     }

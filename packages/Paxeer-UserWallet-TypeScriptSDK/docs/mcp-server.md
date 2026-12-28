@@ -13,7 +13,7 @@ Add this to your MCP client configuration (e.g. Claude Desktop, Windsurf, Cursor
       "command": "node",
       "args": ["/root/dev-portal/Paxeer-UserWallet-TypeScriptSDK/dist/mcp/server.js"],
       "env": {
-        "API_BASE_URL": "https://us-east-1.user-stats.sidiora.exchange",
+        "API_BASE_URL": "https://user-stats.invalid",
         "API_TOKEN": "your-token-here"
       }
     }
@@ -25,7 +25,7 @@ Add this to your MCP client configuration (e.g. Claude Desktop, Windsurf, Cursor
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `API_BASE_URL` | Base URL for the API | `https://us-east-1.user-stats.sidiora.exchange` |
+| `API_BASE_URL` | Base URL for the API | `https://user-stats.invalid` |
 | `API_TOKEN` | Bearer token for authentication | — |
 | `API_KEY` | API key for authentication | — |
 

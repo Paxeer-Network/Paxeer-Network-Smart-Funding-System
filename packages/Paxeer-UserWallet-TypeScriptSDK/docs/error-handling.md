@@ -39,7 +39,7 @@ You can set up a global error handler when initializing the client:
 
 ```typescript
 const client = new ApiClient({
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   onError: (error) => {
     if (error.isUnauthorized) {
       // Redirect to login
@@ -55,7 +55,7 @@ const client = new ApiClient({
 
 ```typescript
 const client = new ApiClient({
-  baseUrl: 'https://us-east-1.user-stats.sidiora.exchange',
+  baseUrl: 'https://user-stats.invalid',
   onRequest: (config) => {
     // Modify request before sending
     console.log(`${config.method} ${config.url}`);
